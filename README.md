@@ -1,9 +1,14 @@
 # Hat Whatsapp
 
-- Rebranding ID: 68161765b61e49fca4745b6e
-- User ID: 638f5e15c3c2b8b555bfd90d
-- App name: Hat Whatsapp
-- Product name: Button Sender
+Hat Whatsapp by Hat Infotech F.Z.E.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/hat-whatsapp/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/hat-whatsapp/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/hat-whatsapp/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Hat Whatsapp** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/hat-whatsapp/releases/latest) and reinstall.
